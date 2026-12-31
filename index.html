@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delhi Bakery - Freshly Baked Happiness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navbar & Sub-header -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <div class="nav-container">
+        <ul class="nav-links left-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+
+        <div class="logo-badge">
+          <a href="#home">
+            <img src="logo-white.png" alt="Delhi Bakery Logo" />
+          </a>
+        </div>
+
+        <ul class="nav-links right-links">
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+
+        <!-- Cart Button in Navbar -->
+        <button class="cart-nav-btn" id="openCartBtn" aria-label="Open Cart">
+          &#128722; Cart <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Contact & Address Strip -->
+    <div class="info-strip">
+      <div class="container info-grid">
+        <div class="info-item">
+          <span class="info-icon pulse-icon">&#128666;</span>
+          <div>
+            <small>For Delivery, Call us</small>
+            <strong>+91 9918538300</strong>
+          </div>
+        </div>
+        <div class="info-item right-align">
+          <span class="info-icon">&#128205;</span>
+          <div>
+            <p>D-15, Industrial Area, District Balrampur<br>Uttar Pradesh Pin No - 271201.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Slider Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-slide active" style="background-image: url('slide1.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="script-title">Order Today, While It's Hot!</h1>
+        <p>Eat Delicious &amp; Tasty Fast-Foods With Real Flavours</p>
+        <a href="#products" class="btn-primary hero-btn">ORDER ONLINE NOW</a>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('img-about.png');">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="script-title">Freshly Baked Every Morning</h1>
+        <p>Crispy Rusk, Khari, Breads &amp; Premium Biscuits</p>
+        <a href="#products" class="btn-primary hero-btn">EXPLORE MENU</a>
+      </div>
+    </div>
+    <div class="hero-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+    </div>
+  </section>
+
+  <!-- About Delhi Bakery Section -->
+  <section id="about" class="about-section reveal">
+    <div class="container about-grid">
+      <div class="about-images">
+        <div class="img-frame small-frame">
+          <img src="img-about (1).png" onerror="this.src='fruit-bread.png'" alt="Bakery Rusk" class="about-img-small" />
+        </div>
+        <div class="img-frame large-frame">
+          <img src="img-about.png" onerror="this.src='slide1.jpg'" alt="Fresh Fruit Bread" class="about-img-large" />
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="mini-icon">&#127838;</div>
+        <h2 class="section-script-heading">About Delhi Bakery</h2>
+        <div class="wave-divider">〰〰〰</div>
+        <p>
+          At Delhi Bakery we take great pride in the quality of our work being fully committed to the satisfaction of our customers who became our challenge, inspiration and motivation. Our Bakery Rusk is prepared using quality ingredients and appreciated for its taste, crispness and quality.
+        </p>
+        <p>
+          We offer Bakery Rusk in quality packaging and at nominal rates. Owing to our fast transport facilities, we are capable of delivering the orders on time.
+        </p>
+        <a href="#products" class="btn-primary">ORDER NOW</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark Navy Features Banner -->
+  <section class="features-section reveal">
+    <div class="container features-grid">
+      <div class="feature-card">
+        <div class="feature-icon-wrap">
+          <img src="feature-1.svg" alt="Fresh Ingredients" class="feature-svg" />
+        </div>
+        <div class="wave-divider small">〰〰</div>
+        <h3>Fresh Ingredients</h3>
+        <p>Delhi Bakery carefully select the source of our ingredients and raw material.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon-wrap">
+          <img src="feature-2.svg" alt="The Certified Chefs" class="feature-svg" />
+        </div>
+        <div class="wave-divider small">〰〰</div>
+        <h3>The Certified Chefs</h3>
+        <p>A chef is a culinary professional with specialized training in a particular area of cooking.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon-wrap">
+          <img src="feature-3.svg" alt="30 Mins Delivery" class="feature-svg" />
+        </div>
+        <div class="wave-divider small">〰〰</div>
+        <h3>30 Mins Delivery</h3>
+        <p>Delhi Bakery comes with a 30-minute guarantee from the time an order is placed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Products Section -->
+  <section id="products" class="products-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-script-heading">Our Products</h2>
+        <div class="wave-divider">〰〰〰</div>
+      </div>
+
+      <div class="product-tabs">
+        <button class="tab-btn" data-category="breads">BREADS</button>
+        <button class="tab-btn" data-category="rusk">RUSK</button>
+        <button class="tab-btn" data-category="khari">KHARI</button>
+        <button class="tab-btn active" data-category="biscuits">BISCUITS</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Deal of the Week Dark Navy Section -->
+  <section class="deal-section reveal">
+    <div class="container deal-grid">
+      <div class="deal-content">
+        <span class="deal-subtitle">Best Chocolate Chip Cookies 〰〰</span>
+        <h2 class="deal-title">Biscuit Combo Pack</h2>
+        <p>
+          As an eminent enterprise in this domain, we have been able to export and supply Bakery Biscuit. Offered biscuit is widely consumed as edible food items and as snacks in party, celebration and other occasions. This biscuit is hygienically processed utilizing excellent grade ingredients like edible oil, flour and sugar.
+        </p>
+        <button class="btn-primary" onclick="addDealToCart()">ADD COMBO TO CART (₹180)</button>
+      </div>
+      <div class="deal-image">
+        <div class="deal-ring">
+          <img src="img-deal-of-the-week.png" alt="Assorted Bakery Cookies Plate" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-script-heading">Why people love delhi bakery</h2>
+        <div class="wave-divider">〰〰〰</div>
+      </div>
+
+      <div class="testimonial-slider">
+        <button class="slider-arrow prev" id="prevTestimonial">&#10094;</button>
+        <div class="testimonial-box" id="testimonialBox">
+          <p id="testimonialText">
+            "I must say they offer the best Khari I have ever had. They have good variety of other bakery items too. We even tried biscuits, rusk and all were freshly baked and awesome in taste."
+          </p>
+          <span class="testimonial-author" id="testimonialAuthor">— Rahul Verma, Balrampur</span>
+        </div>
+        <button class="slider-arrow next" id="nextTestimonial">&#10095;</button>
+      </div>
+
+      <div class="testimonial-dots">
+        <span class="t-dot active" data-index="0"></span>
+        <span class="t-dot" data-index="1"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Gallery Section -->
+  <section class="instagram-section reveal">
+    <div class="section-header">
+      <h2 class="section-script-heading">Follow us on Instagram</h2>
+      <div class="wave-divider">〰〰〰</div>
+    </div>
+
+    <div class="insta-strip">
+      <div class="insta-item">
+        <img src="instagram-1.jpg" alt="Delhi Bakery Pack 1" />
+        <div class="insta-overlay"><span>&#128247; View Post</span></div>
+      </div>
+      <div class="insta-item">
+        <img src="instagram-2.jpg" alt="Delhi Premium Rusk" />
+        <div class="insta-overlay"><span>&#128247; View Post</span></div>
+      </div>
+      <div class="insta-item">
+        <img src="instagram-3.jpg" alt="Delhi Bakery Jar Cookies" />
+        <div class="insta-overlay"><span>&#128247; View Post</span></div>
+      </div>
+      <div class="insta-item">
+        <img src="instagram-4.jpg" alt="Delhi Cookies Packets" />
+        <div class="insta-overlay"><span>&#128247; View Post</span></div>
+      </div>
+      <div class="insta-item">
+        <img src="instagram-5.jpg" alt="Delhi Bakery Red Packs" />
+        <div class="insta-overlay"><span>&#128247; View Post</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-logo">
+        <img src="logo-white.png" alt="Delhi Bakery" />
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Our Address</h4>
+          <p>D-15, Industrial Area, District Balrampur<br>Uttar Pradesh Pin No - 271201.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <p>Sat – Thur: 9:00 AM – 9:00 PM<br>Friday: Closed</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contact us</h4>
+          <p>
+            Email: bhavishaydhankash@gmail.com<br>
+            Phone: 05263356176, +91 9918538300, +91 9161732725
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-links-row">
+        <a href="#about">About Us</a>
+        <a href="#contact">Complain Us</a>
+        <a href="#contact">Consumer Feedback</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 Delhi Bakery. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart & Checkout Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>&#128722; Your Bakery Order</h3>
+      <button class="close-cart-btn" id="closeCartBtn">&times;</button>
+    </div>
+
+    <div class="cart-body" id="cartItemsContainer">
+      <p class="empty-cart-msg">Your cart is empty. Add fresh items from our menu!</p>
+    </div>
+
+    <div class="cart-footer" id="cartFooter" style="display: none;">
+      <div class="cart-total-row">
+        <span>Total Amount:</span>
+        <strong id="cartTotalAmount">₹0</strong>
+      </div>
+
+      <form id="orderForm" class="checkout-form">
+        <h4>Delivery Details</h4>
+        <input type="text" id="customerName" placeholder="Your Full Name *" required />
+        <input type="tel" id="customerPhone" placeholder="Mobile Number (10 digits) *" pattern="[0-9]{10}" required />
+        <textarea id="customerAddress" rows="2" placeholder="Complete Delivery Address *" required></textarea>
+        <input type="text" id="orderNotes" placeholder="Any special note (optional)" />
+
+        <button type="submit" class="btn-primary place-order-btn" id="placeOrderBtn">
+          PLACE ORDER (CASH ON DELIVERY)
+        </button>
+      </form>
+    </div>
+
+    <!-- Order Success Message -->
+    <div class="order-success-box" id="orderSuccessBox" style="display: none;">
+      <div class="success-check">&#10004;</div>
+      <h3>Order Placed Successfully!</h3>
+      <p id="orderSuccessDetails"></p>
+      <button class="btn-primary" id="continueShoppingBtn">ORDER MORE ITEMS</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast-msg" id="toastMsg">Item added to cart!</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
